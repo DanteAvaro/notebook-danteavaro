@@ -4,42 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "df8ca4b4fcdd9439",
+        "id": "c46ea0eac09217f7",
         "type": "tabs",
         "children": [
           {
-            "id": "bdccc94aba827ffa",
+            "id": "4acaf04a5535f7d6",
             "type": "leaf",
             "state": {
-              "type": "canvas",
-              "state": {
-                "file": "content/juan.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 0,
-                  "zoom": 0
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "juan"
-            }
-          },
-          {
-            "id": "c4252dbffbbac05b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "content/jo.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "jo"
+              "title": "Nueva pestaña"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -207,7 +185,7 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "c4252dbffbbac05b",
+  "active": "058678d4578ec8fb",
   "lastOpenFiles": [
     "content/juan.canvas",
     "content/proposal/pepe2.md",
