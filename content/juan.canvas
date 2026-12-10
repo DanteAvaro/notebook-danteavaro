@@ -1,0 +1,9 @@
+{
+	"nodes":[
+		{"id":"c9c248966a812cc5","x":-260,"y":-200,"width":250,"height":60,"type":"text","text":"Pepe [[pepe2]]"},
+		{"id":"a25d5502b9355b60","x":-125,"y":-30,"width":250,"height":60,"type":"text","text":"así [[jo]]"}
+	],
+	"edges":[
+		{"id":"3e0c685e9a2304ab","fromNode":"c9c248966a812cc5","fromSide":"bottom","toNode":"a25d5502b9355b60","toSide":"top"}
+	]
+}
