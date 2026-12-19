@@ -1,3 +1,80 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+.page-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.page-title::before {
+  content: "";
+  display: block;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background-image: url("/dante-avatar.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+article,
+article p,
+article li,
+article blockquote,
+article td,
+article th {
+  font-family: "Bona Nova", Georgia, serif !important;
+}
+
+article p,
+article li {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Estética del sitio personal: modo claro */
+
+:root:not([saved-theme="dark"]) .sidebar.left {
+  background-color: #ffffff !important;
+  border-right: 1px solid #e5e5e5;
+}
+
+:root:not([saved-theme="dark"]) article a:not(.broken) {
+  color: #242424 !important;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+:root:not([saved-theme="dark"]) article a.internal:not(.broken) {
+  background-color: transparent !important;
+}
+
+/* Tipografía de la navegación lateral */
+
+.sidebar.left,
+.sidebar.left a,
+.sidebar.left button,
+.sidebar.left input {
+  font-family: "Bona Nova", Georgia, serif !important;
+}
+
+/* Refinamiento visual del modo claro */
+
+:root:not([saved-theme="dark"]) .sidebar.right {
+  background-color: #ffffff !important;
+  border-left: 1px solid #e5e5e5;
+}
+
+:root:not([saved-theme="dark"]) article p,
+:root:not([saved-theme="dark"]) article li,
+:root:not([saved-theme="dark"]) article blockquote {
+  color: #151515 !important;
+}
+
+.breadcrumb-container,
+.content-meta {
+  font-family: "Bona Nova", Georgia, serif !important;
+}

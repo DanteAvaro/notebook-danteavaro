@@ -1,0 +1,18 @@
+# Dante Avaro | Research Notebook
+
+> Espacio de publicación de textos de autoría de Dante Avaro
+> sobre ciencia política, filosofía política y gobernanza digital.
+
+El sitio reúne ensayos, artículos, documentos de trabajo
+y otros desarrollos de investigación del autor.
+
+## Criterios de interpretación
+
+Los textos pueden encontrarse en diferentes estadios de
+elaboración. Debe atenderse a la fecha y al estado de cada
+documento al utilizarlo o citarlo.
+
+## Navegación
+
+- [Página principal](https://notebook.danteavaro.biz/): Presentación del sitio.
+- [Sitemap](https://notebook.danteavaro.biz/sitemap.xml): Inventario de páginas públicas.
